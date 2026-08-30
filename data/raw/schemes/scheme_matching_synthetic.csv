@@ -1,0 +1,501 @@
+scheme_record_id,scheme_name,source_status,target_enterprise_size,sector,enterprise_stage,min_age,target_group,support_purpose,indicative_support_pct,documentation_complexity,synthetic_match_label,note
+SCH-00001,PMEGP,SYNTHETIC_DEMO,Micro,Manufacturing,Both,39,Any,Equipment,35.2,MEDIUM,POTENTIALLY_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00002,MUDRA,SYNTHETIC_DEMO,"Micro,Small",Services,Both,24,SC/ST,Technology,21.1,HIGH,POTENTIALLY_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00003,Technology Upgradation,SYNTHETIC_DEMO,Medium,Agro Processing,Existing Enterprise,23,SC/ST,Business Setup,39.2,HIGH,POTENTIALLY_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00004,MUDRA,SYNTHETIC_DEMO,Micro,Services,Existing Enterprise,28,General,Training,0.9,LOW,NOT_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00005,Technology Upgradation,SYNTHETIC_DEMO,"Micro,Small",Manufacturing,Both,41,Any,Training,46.0,HIGH,NOT_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00006,Technology Upgradation,SYNTHETIC_DEMO,Small,Services,New Enterprise,43,SC/ST,Technology,47.4,LOW,ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00007,PMEGP,SYNTHETIC_DEMO,Small,General MSME,New Enterprise,36,SC/ST,Business Setup,0.3,MEDIUM,NOT_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00008,Stand-Up India,SYNTHETIC_DEMO,Small,Food Processing,New Enterprise,23,SC/ST,Working Capital,20.5,LOW,NOT_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00009,Technology Upgradation,SYNTHETIC_DEMO,Medium,Manufacturing,Both,29,General,Business Setup,16.2,HIGH,NOT_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00010,Technology Upgradation,SYNTHETIC_DEMO,Micro,General MSME,Both,46,Any,Training,2.7,HIGH,NOT_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00011,CGTMSE,SYNTHETIC_DEMO,Medium,Agro Processing,Existing Enterprise,36,Women,Business Setup,14.1,HIGH,POTENTIALLY_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00012,CGTMSE,SYNTHETIC_DEMO,Small,Food Processing,New Enterprise,24,Any,Business Setup,29.5,MEDIUM,ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00013,Digital MSME,SYNTHETIC_DEMO,Micro,Food Processing,Existing Enterprise,59,General,Business Setup,40.6,LOW,POTENTIALLY_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00014,Technology Upgradation,SYNTHETIC_DEMO,Small,Services,Existing Enterprise,61,General,Technology,16.0,HIGH,ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00015,MUDRA,SYNTHETIC_DEMO,Medium,Food Processing,Existing Enterprise,52,Women,Technology,49.2,LOW,NOT_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00016,Stand-Up India,SYNTHETIC_DEMO,Medium,Manufacturing,Existing Enterprise,22,Women,Business Setup,11.0,MEDIUM,ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00017,PMFME,SYNTHETIC_DEMO,"Micro,Small",General MSME,Both,32,SC/ST,Equipment,35.9,MEDIUM,NOT_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00018,Technology Upgradation,SYNTHETIC_DEMO,"Micro,Small",Services,Both,46,Any,Business Setup,28.9,HIGH,NOT_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00019,Technology Upgradation,SYNTHETIC_DEMO,Medium,Agro Processing,Both,30,Any,Working Capital,40.1,HIGH,POTENTIALLY_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00020,Technology Upgradation,SYNTHETIC_DEMO,Medium,Agro Processing,New Enterprise,51,Women,Training,6.4,MEDIUM,NOT_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00021,Technology Upgradation,SYNTHETIC_DEMO,Small,Food Processing,New Enterprise,61,General,Business Setup,21.6,MEDIUM,NOT_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00022,Stand-Up India,SYNTHETIC_DEMO,Medium,Agro Processing,New Enterprise,60,Women,Technology,39.5,LOW,ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00023,Technology Upgradation,SYNTHETIC_DEMO,Small,Agro Processing,Existing Enterprise,35,Women,Training,0.9,LOW,ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00024,CGTMSE,SYNTHETIC_DEMO,Small,Manufacturing,Existing Enterprise,46,Women,Business Setup,43.9,HIGH,NOT_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00025,Technology Upgradation,SYNTHETIC_DEMO,"Micro,Small",Agro Processing,Existing Enterprise,56,Any,Training,25.5,MEDIUM,NOT_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00026,Technology Upgradation,SYNTHETIC_DEMO,Medium,Food Processing,New Enterprise,23,Women,Equipment,24.4,LOW,POTENTIALLY_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00027,Stand-Up India,SYNTHETIC_DEMO,"Micro,Small",Manufacturing,Existing Enterprise,51,General,Business Setup,20.2,MEDIUM,NOT_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00028,PMFME,SYNTHETIC_DEMO,Small,Agro Processing,Both,21,SC/ST,Equipment,40.4,LOW,NOT_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00029,MUDRA,SYNTHETIC_DEMO,Micro,General MSME,New Enterprise,50,SC/ST,Training,48.9,MEDIUM,POTENTIALLY_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00030,PMFME,SYNTHETIC_DEMO,Medium,Agro Processing,Existing Enterprise,21,Any,Technology,31.7,LOW,POTENTIALLY_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00031,PMFME,SYNTHETIC_DEMO,Small,Services,Both,46,General,Training,37.9,MEDIUM,POTENTIALLY_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00032,CGTMSE,SYNTHETIC_DEMO,Small,Services,Both,59,Women,Technology,37.7,HIGH,ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00033,Digital MSME,SYNTHETIC_DEMO,Medium,Food Processing,Existing Enterprise,63,Any,Training,5.1,LOW,POTENTIALLY_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00034,MUDRA,SYNTHETIC_DEMO,Small,General MSME,Existing Enterprise,38,General,Training,19.1,MEDIUM,NOT_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00035,Technology Upgradation,SYNTHETIC_DEMO,Micro,Manufacturing,Both,40,SC/ST,Technology,24.5,HIGH,NOT_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00036,PMEGP,SYNTHETIC_DEMO,Small,Agro Processing,Existing Enterprise,40,Women,Business Setup,42.0,LOW,NOT_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00037,Digital MSME,SYNTHETIC_DEMO,"Micro,Small",Manufacturing,Existing Enterprise,21,SC/ST,Technology,31.7,MEDIUM,ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00038,PMEGP,SYNTHETIC_DEMO,Small,Services,Both,40,General,Business Setup,48.2,LOW,NOT_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00039,MUDRA,SYNTHETIC_DEMO,Small,Food Processing,Existing Enterprise,58,General,Working Capital,40.8,LOW,POTENTIALLY_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00040,MUDRA,SYNTHETIC_DEMO,Small,Services,Both,24,Women,Working Capital,46.7,MEDIUM,POTENTIALLY_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00041,CGTMSE,SYNTHETIC_DEMO,Small,Manufacturing,Both,35,Any,Technology,31.4,LOW,NOT_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00042,Technology Upgradation,SYNTHETIC_DEMO,Micro,General MSME,New Enterprise,50,Women,Working Capital,47.0,MEDIUM,NOT_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00043,PMEGP,SYNTHETIC_DEMO,Medium,Services,Both,61,General,Business Setup,18.7,MEDIUM,POTENTIALLY_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00044,PMFME,SYNTHETIC_DEMO,Micro,General MSME,New Enterprise,19,Women,Business Setup,28.5,MEDIUM,NOT_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00045,Stand-Up India,SYNTHETIC_DEMO,Micro,Agro Processing,Both,44,Any,Business Setup,21.2,LOW,POTENTIALLY_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00046,Stand-Up India,SYNTHETIC_DEMO,Micro,Food Processing,Existing Enterprise,19,Any,Working Capital,25.8,HIGH,POTENTIALLY_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00047,Technology Upgradation,SYNTHETIC_DEMO,"Micro,Small",Agro Processing,Both,64,Women,Business Setup,12.3,HIGH,NOT_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00048,Stand-Up India,SYNTHETIC_DEMO,Small,Agro Processing,Existing Enterprise,43,Women,Training,13.8,LOW,POTENTIALLY_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00049,PMEGP,SYNTHETIC_DEMO,Medium,Services,Existing Enterprise,59,Any,Working Capital,39.1,MEDIUM,ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00050,Stand-Up India,SYNTHETIC_DEMO,Micro,General MSME,Existing Enterprise,39,SC/ST,Equipment,2.3,HIGH,ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00051,Digital MSME,SYNTHETIC_DEMO,Small,Agro Processing,Both,22,SC/ST,Technology,36.9,MEDIUM,NOT_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00052,Stand-Up India,SYNTHETIC_DEMO,"Micro,Small",Manufacturing,Both,40,Women,Equipment,7.0,MEDIUM,ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00053,MUDRA,SYNTHETIC_DEMO,Small,Manufacturing,Existing Enterprise,22,SC/ST,Working Capital,26.7,HIGH,NOT_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00054,PMEGP,SYNTHETIC_DEMO,Small,General MSME,New Enterprise,42,Any,Business Setup,46.8,MEDIUM,ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00055,PMFME,SYNTHETIC_DEMO,Medium,General MSME,Existing Enterprise,47,General,Working Capital,45.4,MEDIUM,POTENTIALLY_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00056,PMFME,SYNTHETIC_DEMO,Micro,Agro Processing,Both,31,General,Training,0.5,LOW,NOT_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00057,MUDRA,SYNTHETIC_DEMO,Micro,Agro Processing,New Enterprise,64,SC/ST,Equipment,22.0,LOW,POTENTIALLY_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00058,PMEGP,SYNTHETIC_DEMO,Small,Manufacturing,New Enterprise,29,Any,Training,47.9,MEDIUM,ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00059,Technology Upgradation,SYNTHETIC_DEMO,"Micro,Small",Agro Processing,New Enterprise,39,Any,Training,12.8,MEDIUM,NOT_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00060,CGTMSE,SYNTHETIC_DEMO,Micro,Services,New Enterprise,49,SC/ST,Equipment,10.8,LOW,ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00061,PMEGP,SYNTHETIC_DEMO,"Micro,Small",Agro Processing,Existing Enterprise,21,SC/ST,Working Capital,1.6,HIGH,POTENTIALLY_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00062,CGTMSE,SYNTHETIC_DEMO,Small,Services,New Enterprise,18,Any,Business Setup,31.6,MEDIUM,ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00063,Stand-Up India,SYNTHETIC_DEMO,Medium,Agro Processing,Existing Enterprise,26,General,Technology,48.9,HIGH,POTENTIALLY_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00064,Technology Upgradation,SYNTHETIC_DEMO,Small,Manufacturing,New Enterprise,62,General,Training,13.2,MEDIUM,POTENTIALLY_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00065,CGTMSE,SYNTHETIC_DEMO,Small,General MSME,Existing Enterprise,64,Any,Technology,18.0,HIGH,POTENTIALLY_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00066,Stand-Up India,SYNTHETIC_DEMO,Micro,Food Processing,Existing Enterprise,24,Any,Training,37.5,MEDIUM,POTENTIALLY_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00067,MUDRA,SYNTHETIC_DEMO,Small,Manufacturing,New Enterprise,55,Women,Working Capital,28.2,MEDIUM,POTENTIALLY_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00068,PMEGP,SYNTHETIC_DEMO,"Micro,Small",Food Processing,Both,43,General,Training,37.5,LOW,POTENTIALLY_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00069,PMEGP,SYNTHETIC_DEMO,Medium,Agro Processing,New Enterprise,36,Any,Business Setup,10.6,HIGH,POTENTIALLY_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00070,Technology Upgradation,SYNTHETIC_DEMO,Small,Services,New Enterprise,24,Women,Business Setup,45.2,MEDIUM,ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00071,Digital MSME,SYNTHETIC_DEMO,Small,General MSME,Existing Enterprise,49,Women,Technology,5.0,HIGH,ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00072,MUDRA,SYNTHETIC_DEMO,"Micro,Small",Services,New Enterprise,47,Any,Working Capital,11.8,HIGH,NOT_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00073,CGTMSE,SYNTHETIC_DEMO,Micro,General MSME,Existing Enterprise,48,General,Technology,24.2,MEDIUM,POTENTIALLY_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00074,MUDRA,SYNTHETIC_DEMO,Micro,Food Processing,Existing Enterprise,42,Women,Business Setup,45.0,HIGH,NOT_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00075,CGTMSE,SYNTHETIC_DEMO,Small,Services,Both,33,General,Business Setup,18.7,MEDIUM,NOT_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00076,PMEGP,SYNTHETIC_DEMO,"Micro,Small",Services,Existing Enterprise,22,SC/ST,Business Setup,38.2,LOW,NOT_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00077,Digital MSME,SYNTHETIC_DEMO,Small,Food Processing,New Enterprise,56,Women,Technology,39.7,MEDIUM,NOT_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00078,Digital MSME,SYNTHETIC_DEMO,Micro,Food Processing,Both,60,General,Working Capital,24.0,HIGH,ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00079,Stand-Up India,SYNTHETIC_DEMO,Small,Manufacturing,Existing Enterprise,56,Any,Business Setup,2.4,LOW,NOT_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00080,MUDRA,SYNTHETIC_DEMO,Medium,Food Processing,Existing Enterprise,30,SC/ST,Business Setup,31.0,MEDIUM,POTENTIALLY_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00081,Technology Upgradation,SYNTHETIC_DEMO,Small,Services,Existing Enterprise,61,SC/ST,Working Capital,7.0,MEDIUM,ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00082,Technology Upgradation,SYNTHETIC_DEMO,Medium,General MSME,New Enterprise,50,Any,Working Capital,33.4,MEDIUM,POTENTIALLY_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00083,Technology Upgradation,SYNTHETIC_DEMO,Micro,Agro Processing,Existing Enterprise,34,SC/ST,Technology,22.8,MEDIUM,ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00084,PMFME,SYNTHETIC_DEMO,Micro,Food Processing,Both,28,Women,Working Capital,13.7,HIGH,NOT_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00085,PMFME,SYNTHETIC_DEMO,"Micro,Small",Manufacturing,New Enterprise,21,General,Equipment,29.8,HIGH,NOT_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00086,CGTMSE,SYNTHETIC_DEMO,Small,Services,Both,19,Women,Business Setup,33.9,HIGH,NOT_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00087,PMEGP,SYNTHETIC_DEMO,"Micro,Small",Food Processing,Both,49,Women,Working Capital,16.9,HIGH,ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00088,Stand-Up India,SYNTHETIC_DEMO,Medium,Manufacturing,Existing Enterprise,30,Women,Technology,39.3,HIGH,POTENTIALLY_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00089,Stand-Up India,SYNTHETIC_DEMO,Medium,Agro Processing,Existing Enterprise,41,General,Technology,0.2,HIGH,ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00090,Digital MSME,SYNTHETIC_DEMO,Medium,Manufacturing,New Enterprise,18,SC/ST,Working Capital,11.9,LOW,POTENTIALLY_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00091,Digital MSME,SYNTHETIC_DEMO,Medium,Services,New Enterprise,43,Women,Equipment,10.5,LOW,POTENTIALLY_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00092,Digital MSME,SYNTHETIC_DEMO,Micro,Agro Processing,New Enterprise,37,SC/ST,Technology,2.9,HIGH,NOT_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00093,Digital MSME,SYNTHETIC_DEMO,"Micro,Small",Services,New Enterprise,21,SC/ST,Equipment,13.5,HIGH,ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00094,Technology Upgradation,SYNTHETIC_DEMO,Micro,Manufacturing,Existing Enterprise,24,SC/ST,Training,25.8,MEDIUM,NOT_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00095,MUDRA,SYNTHETIC_DEMO,Small,General MSME,Both,26,Women,Technology,27.0,HIGH,ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00096,Technology Upgradation,SYNTHETIC_DEMO,"Micro,Small",Manufacturing,New Enterprise,40,SC/ST,Training,26.7,LOW,NOT_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00097,Digital MSME,SYNTHETIC_DEMO,Small,General MSME,New Enterprise,49,Women,Equipment,7.5,HIGH,POTENTIALLY_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00098,PMEGP,SYNTHETIC_DEMO,Medium,Services,Both,55,General,Technology,46.0,HIGH,NOT_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00099,PMFME,SYNTHETIC_DEMO,Small,General MSME,Existing Enterprise,31,General,Equipment,7.4,HIGH,NOT_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00100,MUDRA,SYNTHETIC_DEMO,Micro,General MSME,New Enterprise,46,Women,Training,20.4,HIGH,ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00101,CGTMSE,SYNTHETIC_DEMO,Medium,Agro Processing,Both,64,Women,Technology,28.0,MEDIUM,NOT_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00102,CGTMSE,SYNTHETIC_DEMO,Medium,Services,New Enterprise,45,Any,Technology,31.4,MEDIUM,ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00103,Technology Upgradation,SYNTHETIC_DEMO,Medium,Food Processing,New Enterprise,42,Women,Training,9.4,MEDIUM,POTENTIALLY_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00104,Stand-Up India,SYNTHETIC_DEMO,"Micro,Small",General MSME,New Enterprise,47,SC/ST,Working Capital,42.7,MEDIUM,POTENTIALLY_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00105,PMFME,SYNTHETIC_DEMO,Micro,General MSME,New Enterprise,47,General,Training,46.7,MEDIUM,ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00106,PMFME,SYNTHETIC_DEMO,Medium,Agro Processing,New Enterprise,53,Women,Business Setup,12.1,MEDIUM,POTENTIALLY_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00107,MUDRA,SYNTHETIC_DEMO,Small,General MSME,Existing Enterprise,41,Any,Technology,43.0,HIGH,ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00108,PMFME,SYNTHETIC_DEMO,Small,General MSME,Both,43,Any,Equipment,32.5,HIGH,ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00109,PMEGP,SYNTHETIC_DEMO,Small,Agro Processing,Existing Enterprise,28,General,Training,1.6,LOW,ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00110,CGTMSE,SYNTHETIC_DEMO,"Micro,Small",Services,New Enterprise,26,Women,Training,8.0,MEDIUM,NOT_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00111,MUDRA,SYNTHETIC_DEMO,"Micro,Small",Services,Both,35,General,Equipment,1.6,LOW,POTENTIALLY_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00112,PMFME,SYNTHETIC_DEMO,Micro,Agro Processing,New Enterprise,53,SC/ST,Equipment,14.7,MEDIUM,POTENTIALLY_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00113,PMEGP,SYNTHETIC_DEMO,Small,Services,Existing Enterprise,18,Any,Technology,11.2,LOW,ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00114,CGTMSE,SYNTHETIC_DEMO,Medium,Manufacturing,Existing Enterprise,47,SC/ST,Equipment,19.3,LOW,NOT_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00115,MUDRA,SYNTHETIC_DEMO,Micro,General MSME,New Enterprise,48,Women,Equipment,12.2,LOW,NOT_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00116,Technology Upgradation,SYNTHETIC_DEMO,Micro,General MSME,Existing Enterprise,55,Women,Training,18.7,HIGH,ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00117,Digital MSME,SYNTHETIC_DEMO,Micro,Services,New Enterprise,31,Any,Business Setup,27.8,HIGH,ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00118,PMEGP,SYNTHETIC_DEMO,Small,Services,Both,37,Women,Business Setup,5.8,LOW,ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00119,PMEGP,SYNTHETIC_DEMO,Micro,Manufacturing,Existing Enterprise,55,Women,Training,25.0,MEDIUM,NOT_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00120,PMEGP,SYNTHETIC_DEMO,Medium,General MSME,Existing Enterprise,25,Any,Training,49.3,HIGH,ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00121,Stand-Up India,SYNTHETIC_DEMO,"Micro,Small",Food Processing,New Enterprise,23,Any,Business Setup,33.1,MEDIUM,ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00122,PMFME,SYNTHETIC_DEMO,Small,Services,New Enterprise,41,Women,Training,42.6,LOW,ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00123,MUDRA,SYNTHETIC_DEMO,Micro,Agro Processing,Both,55,Any,Business Setup,19.7,HIGH,POTENTIALLY_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00124,MUDRA,SYNTHETIC_DEMO,"Micro,Small",Agro Processing,Existing Enterprise,37,SC/ST,Business Setup,15.1,HIGH,POTENTIALLY_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00125,PMFME,SYNTHETIC_DEMO,Small,Services,Existing Enterprise,55,SC/ST,Working Capital,22.5,LOW,POTENTIALLY_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00126,PMEGP,SYNTHETIC_DEMO,"Micro,Small",Services,Both,46,SC/ST,Equipment,42.9,MEDIUM,ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00127,Stand-Up India,SYNTHETIC_DEMO,Small,General MSME,New Enterprise,28,Women,Equipment,24.2,LOW,NOT_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00128,Technology Upgradation,SYNTHETIC_DEMO,"Micro,Small",General MSME,New Enterprise,62,General,Training,14.2,MEDIUM,NOT_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00129,Technology Upgradation,SYNTHETIC_DEMO,Small,Food Processing,Both,46,General,Working Capital,0.4,MEDIUM,ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00130,PMFME,SYNTHETIC_DEMO,Micro,General MSME,New Enterprise,23,SC/ST,Training,9.8,LOW,ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00131,PMFME,SYNTHETIC_DEMO,"Micro,Small",General MSME,Existing Enterprise,59,General,Equipment,28.2,LOW,POTENTIALLY_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00132,MUDRA,SYNTHETIC_DEMO,"Micro,Small",Agro Processing,Both,41,Women,Equipment,8.7,MEDIUM,NOT_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00133,Stand-Up India,SYNTHETIC_DEMO,Small,Services,New Enterprise,43,SC/ST,Business Setup,44.3,MEDIUM,ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00134,MUDRA,SYNTHETIC_DEMO,Micro,Food Processing,Existing Enterprise,50,General,Training,2.8,HIGH,POTENTIALLY_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00135,Stand-Up India,SYNTHETIC_DEMO,"Micro,Small",General MSME,Both,37,General,Training,14.4,LOW,ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00136,PMEGP,SYNTHETIC_DEMO,Micro,Services,Existing Enterprise,34,Women,Equipment,21.1,HIGH,NOT_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00137,Stand-Up India,SYNTHETIC_DEMO,Medium,Manufacturing,Both,39,Any,Technology,32.3,LOW,POTENTIALLY_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00138,CGTMSE,SYNTHETIC_DEMO,Medium,General MSME,New Enterprise,46,SC/ST,Technology,24.6,MEDIUM,ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00139,Digital MSME,SYNTHETIC_DEMO,Micro,Agro Processing,Both,59,Any,Working Capital,40.8,HIGH,NOT_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00140,MUDRA,SYNTHETIC_DEMO,Medium,Food Processing,New Enterprise,43,General,Business Setup,8.2,MEDIUM,POTENTIALLY_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00141,MUDRA,SYNTHETIC_DEMO,Small,General MSME,Both,22,Any,Training,16.0,LOW,ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00142,PMFME,SYNTHETIC_DEMO,"Micro,Small",Manufacturing,Both,28,Any,Working Capital,7.9,HIGH,POTENTIALLY_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00143,Digital MSME,SYNTHETIC_DEMO,Micro,Services,New Enterprise,50,General,Training,44.5,MEDIUM,ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00144,Technology Upgradation,SYNTHETIC_DEMO,Micro,Agro Processing,Both,37,General,Equipment,29.4,HIGH,ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00145,PMFME,SYNTHETIC_DEMO,Small,Agro Processing,Both,55,Women,Working Capital,17.9,LOW,POTENTIALLY_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00146,CGTMSE,SYNTHETIC_DEMO,Medium,General MSME,New Enterprise,20,Any,Technology,24.3,HIGH,NOT_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00147,Stand-Up India,SYNTHETIC_DEMO,Medium,General MSME,Both,32,SC/ST,Training,39.3,HIGH,ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00148,Stand-Up India,SYNTHETIC_DEMO,Small,General MSME,Existing Enterprise,51,Women,Business Setup,2.3,HIGH,ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00149,PMEGP,SYNTHETIC_DEMO,Medium,Services,Both,53,Any,Training,33.4,MEDIUM,NOT_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00150,Digital MSME,SYNTHETIC_DEMO,"Micro,Small",General MSME,New Enterprise,56,Women,Technology,46.1,HIGH,NOT_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00151,PMEGP,SYNTHETIC_DEMO,Micro,Agro Processing,Both,37,General,Training,18.0,MEDIUM,ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00152,PMEGP,SYNTHETIC_DEMO,Micro,Food Processing,New Enterprise,60,General,Training,43.1,MEDIUM,ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00153,CGTMSE,SYNTHETIC_DEMO,Small,Food Processing,Existing Enterprise,44,Women,Training,15.3,MEDIUM,ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00154,CGTMSE,SYNTHETIC_DEMO,"Micro,Small",Agro Processing,Both,36,SC/ST,Working Capital,28.5,MEDIUM,POTENTIALLY_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00155,PMFME,SYNTHETIC_DEMO,"Micro,Small",General MSME,Both,27,Any,Equipment,8.5,HIGH,POTENTIALLY_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00156,MUDRA,SYNTHETIC_DEMO,Medium,Agro Processing,Both,21,SC/ST,Working Capital,11.1,MEDIUM,ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00157,PMFME,SYNTHETIC_DEMO,"Micro,Small",Services,New Enterprise,42,SC/ST,Working Capital,31.5,LOW,NOT_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00158,PMFME,SYNTHETIC_DEMO,"Micro,Small",Food Processing,Existing Enterprise,59,Any,Working Capital,23.3,HIGH,ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00159,PMFME,SYNTHETIC_DEMO,Medium,General MSME,Both,49,General,Training,43.5,MEDIUM,POTENTIALLY_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00160,PMEGP,SYNTHETIC_DEMO,Medium,Agro Processing,New Enterprise,23,Any,Working Capital,22.8,MEDIUM,POTENTIALLY_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00161,Stand-Up India,SYNTHETIC_DEMO,Micro,Food Processing,New Enterprise,34,General,Business Setup,44.5,LOW,ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00162,Digital MSME,SYNTHETIC_DEMO,Medium,Food Processing,Both,38,Any,Technology,43.1,LOW,POTENTIALLY_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00163,CGTMSE,SYNTHETIC_DEMO,Medium,General MSME,New Enterprise,23,Any,Working Capital,16.1,LOW,NOT_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00164,PMFME,SYNTHETIC_DEMO,Medium,Food Processing,Existing Enterprise,27,General,Training,22.1,LOW,NOT_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00165,MUDRA,SYNTHETIC_DEMO,Small,Agro Processing,Both,21,General,Working Capital,11.2,MEDIUM,NOT_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00166,Digital MSME,SYNTHETIC_DEMO,Micro,Services,New Enterprise,41,General,Training,6.1,MEDIUM,POTENTIALLY_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00167,MUDRA,SYNTHETIC_DEMO,"Micro,Small",Manufacturing,New Enterprise,43,General,Business Setup,21.0,HIGH,NOT_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00168,Technology Upgradation,SYNTHETIC_DEMO,Micro,Food Processing,Both,23,Any,Technology,48.6,LOW,NOT_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00169,Stand-Up India,SYNTHETIC_DEMO,Medium,Services,New Enterprise,44,SC/ST,Equipment,47.8,LOW,POTENTIALLY_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00170,CGTMSE,SYNTHETIC_DEMO,Medium,Food Processing,Existing Enterprise,44,Women,Technology,40.3,MEDIUM,NOT_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00171,Technology Upgradation,SYNTHETIC_DEMO,Micro,Food Processing,Both,44,General,Equipment,49.2,MEDIUM,ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00172,PMEGP,SYNTHETIC_DEMO,Medium,Food Processing,Existing Enterprise,41,General,Working Capital,15.5,MEDIUM,ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00173,PMFME,SYNTHETIC_DEMO,Small,General MSME,New Enterprise,62,General,Equipment,41.4,HIGH,POTENTIALLY_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00174,Technology Upgradation,SYNTHETIC_DEMO,"Micro,Small",Food Processing,New Enterprise,56,SC/ST,Business Setup,1.9,MEDIUM,POTENTIALLY_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00175,MUDRA,SYNTHETIC_DEMO,Micro,Agro Processing,Existing Enterprise,20,General,Equipment,35.0,HIGH,POTENTIALLY_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00176,MUDRA,SYNTHETIC_DEMO,"Micro,Small",Manufacturing,New Enterprise,50,SC/ST,Equipment,7.1,MEDIUM,NOT_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00177,Technology Upgradation,SYNTHETIC_DEMO,Small,Services,Both,37,General,Working Capital,1.2,HIGH,NOT_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00178,PMFME,SYNTHETIC_DEMO,Medium,Services,New Enterprise,36,SC/ST,Business Setup,39.8,LOW,NOT_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00179,CGTMSE,SYNTHETIC_DEMO,"Micro,Small",Agro Processing,Existing Enterprise,49,General,Working Capital,18.9,LOW,NOT_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00180,Stand-Up India,SYNTHETIC_DEMO,"Micro,Small",General MSME,New Enterprise,28,General,Business Setup,40.6,HIGH,POTENTIALLY_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00181,PMFME,SYNTHETIC_DEMO,Small,General MSME,Existing Enterprise,43,SC/ST,Working Capital,30.2,LOW,ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00182,MUDRA,SYNTHETIC_DEMO,Small,Manufacturing,New Enterprise,19,Any,Business Setup,1.2,HIGH,POTENTIALLY_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00183,Stand-Up India,SYNTHETIC_DEMO,Small,Manufacturing,Both,23,SC/ST,Training,21.3,MEDIUM,ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00184,MUDRA,SYNTHETIC_DEMO,Micro,General MSME,New Enterprise,55,Women,Technology,38.8,MEDIUM,ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00185,Digital MSME,SYNTHETIC_DEMO,Medium,Agro Processing,New Enterprise,62,Any,Business Setup,31.7,LOW,POTENTIALLY_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00186,PMFME,SYNTHETIC_DEMO,Micro,General MSME,Both,51,Women,Training,11.1,HIGH,POTENTIALLY_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00187,Digital MSME,SYNTHETIC_DEMO,Small,Services,Existing Enterprise,28,General,Technology,46.4,MEDIUM,ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00188,MUDRA,SYNTHETIC_DEMO,Micro,Manufacturing,Existing Enterprise,41,SC/ST,Business Setup,34.9,MEDIUM,ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00189,CGTMSE,SYNTHETIC_DEMO,Small,Agro Processing,Existing Enterprise,50,Any,Technology,42.0,MEDIUM,NOT_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00190,CGTMSE,SYNTHETIC_DEMO,"Micro,Small",Manufacturing,Existing Enterprise,51,Women,Equipment,26.2,HIGH,POTENTIALLY_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00191,PMFME,SYNTHETIC_DEMO,Micro,General MSME,New Enterprise,24,SC/ST,Technology,24.4,MEDIUM,POTENTIALLY_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00192,Digital MSME,SYNTHETIC_DEMO,Small,Services,Existing Enterprise,54,Any,Training,28.4,HIGH,ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00193,PMFME,SYNTHETIC_DEMO,Small,Services,Existing Enterprise,49,SC/ST,Training,6.4,LOW,NOT_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00194,PMEGP,SYNTHETIC_DEMO,Small,Manufacturing,New Enterprise,48,Any,Business Setup,39.8,LOW,NOT_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00195,Stand-Up India,SYNTHETIC_DEMO,Medium,Food Processing,New Enterprise,30,General,Working Capital,3.8,LOW,ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00196,PMEGP,SYNTHETIC_DEMO,"Micro,Small",Manufacturing,Existing Enterprise,62,Any,Training,0.3,LOW,NOT_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00197,MUDRA,SYNTHETIC_DEMO,"Micro,Small",General MSME,Existing Enterprise,29,General,Technology,49.3,HIGH,POTENTIALLY_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00198,Digital MSME,SYNTHETIC_DEMO,Small,Manufacturing,New Enterprise,22,SC/ST,Business Setup,3.2,MEDIUM,NOT_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00199,MUDRA,SYNTHETIC_DEMO,Micro,Manufacturing,Both,31,Any,Working Capital,36.7,MEDIUM,NOT_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00200,PMEGP,SYNTHETIC_DEMO,Micro,Food Processing,Both,29,Women,Working Capital,6.1,MEDIUM,ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00201,Digital MSME,SYNTHETIC_DEMO,Micro,Manufacturing,Both,53,Any,Business Setup,13.4,LOW,POTENTIALLY_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00202,Stand-Up India,SYNTHETIC_DEMO,"Micro,Small",General MSME,Both,25,General,Technology,15.8,LOW,POTENTIALLY_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00203,Technology Upgradation,SYNTHETIC_DEMO,Small,Services,Existing Enterprise,19,Women,Training,3.6,HIGH,ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00204,MUDRA,SYNTHETIC_DEMO,"Micro,Small",Food Processing,Both,46,Any,Working Capital,41.3,MEDIUM,ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00205,Stand-Up India,SYNTHETIC_DEMO,Small,Manufacturing,New Enterprise,25,Any,Working Capital,22.3,HIGH,POTENTIALLY_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00206,Technology Upgradation,SYNTHETIC_DEMO,Medium,Manufacturing,Existing Enterprise,26,Women,Business Setup,4.7,HIGH,NOT_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00207,PMFME,SYNTHETIC_DEMO,Micro,Agro Processing,Existing Enterprise,18,Any,Technology,49.7,LOW,ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00208,MUDRA,SYNTHETIC_DEMO,Micro,Food Processing,Both,32,Women,Training,13.1,HIGH,NOT_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00209,Stand-Up India,SYNTHETIC_DEMO,Small,Manufacturing,Both,38,Women,Business Setup,46.0,LOW,NOT_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00210,Stand-Up India,SYNTHETIC_DEMO,Small,Food Processing,Both,52,Women,Working Capital,49.7,MEDIUM,POTENTIALLY_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00211,PMFME,SYNTHETIC_DEMO,Micro,Manufacturing,Existing Enterprise,40,General,Technology,18.6,HIGH,NOT_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00212,PMFME,SYNTHETIC_DEMO,Medium,Agro Processing,Both,28,Any,Working Capital,41.8,HIGH,POTENTIALLY_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00213,Stand-Up India,SYNTHETIC_DEMO,Micro,Agro Processing,New Enterprise,58,Any,Business Setup,17.2,MEDIUM,NOT_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00214,PMEGP,SYNTHETIC_DEMO,"Micro,Small",Services,New Enterprise,59,Any,Training,32.0,LOW,POTENTIALLY_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00215,Stand-Up India,SYNTHETIC_DEMO,Micro,Services,Both,59,Any,Training,37.0,HIGH,NOT_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00216,PMFME,SYNTHETIC_DEMO,"Micro,Small",Agro Processing,Existing Enterprise,56,Any,Working Capital,44.8,MEDIUM,POTENTIALLY_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00217,PMEGP,SYNTHETIC_DEMO,Small,General MSME,Existing Enterprise,36,General,Working Capital,2.7,LOW,NOT_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00218,PMFME,SYNTHETIC_DEMO,Small,General MSME,Existing Enterprise,37,General,Equipment,15.5,LOW,NOT_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00219,CGTMSE,SYNTHETIC_DEMO,Micro,Manufacturing,New Enterprise,50,Women,Business Setup,7.5,MEDIUM,ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00220,PMFME,SYNTHETIC_DEMO,Small,Agro Processing,Existing Enterprise,63,Any,Working Capital,1.0,MEDIUM,NOT_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00221,Digital MSME,SYNTHETIC_DEMO,Micro,Food Processing,Both,61,SC/ST,Equipment,34.1,HIGH,POTENTIALLY_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00222,Stand-Up India,SYNTHETIC_DEMO,Micro,Food Processing,Existing Enterprise,51,Any,Business Setup,36.3,HIGH,ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00223,Stand-Up India,SYNTHETIC_DEMO,Micro,Agro Processing,Existing Enterprise,26,SC/ST,Business Setup,14.7,LOW,POTENTIALLY_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00224,Technology Upgradation,SYNTHETIC_DEMO,"Micro,Small",General MSME,Existing Enterprise,26,Women,Business Setup,14.3,LOW,ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00225,MUDRA,SYNTHETIC_DEMO,Small,General MSME,Existing Enterprise,21,Women,Equipment,7.5,HIGH,ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00226,PMEGP,SYNTHETIC_DEMO,"Micro,Small",Food Processing,Existing Enterprise,20,Women,Technology,33.4,HIGH,NOT_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00227,PMEGP,SYNTHETIC_DEMO,Micro,Manufacturing,Both,46,Women,Equipment,36.7,LOW,ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00228,Digital MSME,SYNTHETIC_DEMO,"Micro,Small",Manufacturing,Both,41,Any,Working Capital,42.5,LOW,ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00229,CGTMSE,SYNTHETIC_DEMO,Medium,Agro Processing,Existing Enterprise,57,Any,Equipment,41.9,HIGH,ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00230,MUDRA,SYNTHETIC_DEMO,Small,Food Processing,New Enterprise,56,Women,Technology,30.2,HIGH,ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00231,Digital MSME,SYNTHETIC_DEMO,Small,Agro Processing,New Enterprise,20,SC/ST,Training,47.9,LOW,NOT_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00232,Digital MSME,SYNTHETIC_DEMO,"Micro,Small",General MSME,New Enterprise,28,Any,Working Capital,24.9,LOW,POTENTIALLY_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00233,PMEGP,SYNTHETIC_DEMO,Small,Food Processing,Both,29,General,Business Setup,10.8,LOW,POTENTIALLY_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00234,PMEGP,SYNTHETIC_DEMO,Medium,Food Processing,Both,37,Any,Equipment,29.8,LOW,POTENTIALLY_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00235,Digital MSME,SYNTHETIC_DEMO,Small,General MSME,Both,32,SC/ST,Training,17.1,HIGH,NOT_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00236,PMFME,SYNTHETIC_DEMO,Small,Agro Processing,New Enterprise,33,General,Training,10.9,LOW,ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00237,Technology Upgradation,SYNTHETIC_DEMO,Small,General MSME,Existing Enterprise,24,Any,Training,41.0,HIGH,ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00238,PMEGP,SYNTHETIC_DEMO,Micro,Services,Existing Enterprise,46,SC/ST,Working Capital,38.3,MEDIUM,ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00239,Technology Upgradation,SYNTHETIC_DEMO,Small,General MSME,New Enterprise,55,Women,Technology,40.4,HIGH,POTENTIALLY_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00240,Stand-Up India,SYNTHETIC_DEMO,Medium,Food Processing,New Enterprise,55,SC/ST,Training,43.2,MEDIUM,POTENTIALLY_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00241,Technology Upgradation,SYNTHETIC_DEMO,Micro,Agro Processing,Existing Enterprise,39,Any,Working Capital,22.2,HIGH,NOT_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00242,PMFME,SYNTHETIC_DEMO,Small,Food Processing,New Enterprise,58,General,Training,7.0,MEDIUM,NOT_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00243,CGTMSE,SYNTHETIC_DEMO,Micro,Food Processing,Existing Enterprise,23,General,Technology,38.2,HIGH,NOT_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00244,Technology Upgradation,SYNTHETIC_DEMO,Small,Agro Processing,Both,60,SC/ST,Working Capital,17.1,MEDIUM,NOT_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00245,Technology Upgradation,SYNTHETIC_DEMO,Micro,Agro Processing,New Enterprise,53,General,Equipment,21.6,HIGH,NOT_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00246,Technology Upgradation,SYNTHETIC_DEMO,Medium,Manufacturing,Both,37,SC/ST,Working Capital,17.6,HIGH,ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00247,PMEGP,SYNTHETIC_DEMO,Small,Manufacturing,Existing Enterprise,59,Women,Business Setup,7.5,LOW,NOT_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00248,PMEGP,SYNTHETIC_DEMO,Micro,Agro Processing,Both,50,General,Business Setup,49.3,LOW,POTENTIALLY_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00249,Stand-Up India,SYNTHETIC_DEMO,Medium,Agro Processing,Existing Enterprise,41,SC/ST,Technology,4.2,HIGH,NOT_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00250,Technology Upgradation,SYNTHETIC_DEMO,Micro,Manufacturing,Existing Enterprise,61,Women,Equipment,9.4,MEDIUM,POTENTIALLY_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00251,CGTMSE,SYNTHETIC_DEMO,Small,Food Processing,New Enterprise,58,Any,Equipment,29.2,MEDIUM,POTENTIALLY_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00252,Digital MSME,SYNTHETIC_DEMO,Medium,General MSME,Existing Enterprise,26,General,Training,12.1,MEDIUM,POTENTIALLY_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00253,CGTMSE,SYNTHETIC_DEMO,Medium,General MSME,Both,49,General,Technology,34.1,LOW,NOT_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00254,PMFME,SYNTHETIC_DEMO,Micro,Agro Processing,New Enterprise,18,General,Business Setup,10.0,HIGH,ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00255,Technology Upgradation,SYNTHETIC_DEMO,"Micro,Small",General MSME,Both,52,General,Training,29.6,MEDIUM,NOT_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00256,MUDRA,SYNTHETIC_DEMO,Micro,Food Processing,Existing Enterprise,60,Any,Working Capital,25.1,MEDIUM,POTENTIALLY_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00257,Digital MSME,SYNTHETIC_DEMO,Small,Services,Existing Enterprise,61,Women,Training,32.6,MEDIUM,POTENTIALLY_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00258,CGTMSE,SYNTHETIC_DEMO,Medium,Manufacturing,Both,45,Women,Technology,50.0,LOW,NOT_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00259,PMEGP,SYNTHETIC_DEMO,Medium,Services,Existing Enterprise,48,Women,Working Capital,16.1,LOW,POTENTIALLY_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00260,Stand-Up India,SYNTHETIC_DEMO,"Micro,Small",Manufacturing,Existing Enterprise,50,Women,Business Setup,27.1,LOW,ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00261,CGTMSE,SYNTHETIC_DEMO,Small,Services,Both,39,Any,Training,29.5,MEDIUM,POTENTIALLY_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00262,PMEGP,SYNTHETIC_DEMO,"Micro,Small",Food Processing,New Enterprise,59,Any,Business Setup,35.3,LOW,NOT_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00263,PMFME,SYNTHETIC_DEMO,Micro,Agro Processing,Both,33,General,Training,23.7,MEDIUM,POTENTIALLY_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00264,Stand-Up India,SYNTHETIC_DEMO,Medium,Food Processing,Existing Enterprise,31,Women,Training,33.8,MEDIUM,NOT_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00265,MUDRA,SYNTHETIC_DEMO,Micro,Agro Processing,Both,47,Any,Working Capital,5.2,MEDIUM,NOT_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00266,Technology Upgradation,SYNTHETIC_DEMO,Small,Manufacturing,New Enterprise,61,General,Business Setup,4.4,LOW,NOT_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00267,Digital MSME,SYNTHETIC_DEMO,Medium,Food Processing,New Enterprise,22,Women,Training,12.6,HIGH,NOT_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00268,PMEGP,SYNTHETIC_DEMO,"Micro,Small",Services,New Enterprise,21,Any,Working Capital,27.3,HIGH,POTENTIALLY_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00269,Stand-Up India,SYNTHETIC_DEMO,"Micro,Small",General MSME,Existing Enterprise,21,SC/ST,Training,17.6,HIGH,POTENTIALLY_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00270,PMFME,SYNTHETIC_DEMO,"Micro,Small",Agro Processing,Existing Enterprise,57,General,Equipment,43.4,LOW,NOT_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00271,PMEGP,SYNTHETIC_DEMO,"Micro,Small",Food Processing,Existing Enterprise,61,General,Business Setup,11.3,LOW,ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00272,MUDRA,SYNTHETIC_DEMO,Small,Manufacturing,New Enterprise,47,General,Business Setup,27.0,LOW,POTENTIALLY_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00273,CGTMSE,SYNTHETIC_DEMO,Medium,Manufacturing,Existing Enterprise,57,Any,Business Setup,6.1,LOW,NOT_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00274,CGTMSE,SYNTHETIC_DEMO,Micro,Food Processing,New Enterprise,24,General,Training,43.2,LOW,NOT_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00275,CGTMSE,SYNTHETIC_DEMO,"Micro,Small",Agro Processing,New Enterprise,25,Any,Equipment,7.9,LOW,POTENTIALLY_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00276,PMFME,SYNTHETIC_DEMO,Micro,Manufacturing,New Enterprise,52,SC/ST,Technology,34.6,LOW,NOT_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00277,CGTMSE,SYNTHETIC_DEMO,Micro,Services,Both,43,SC/ST,Business Setup,48.4,LOW,NOT_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00278,MUDRA,SYNTHETIC_DEMO,"Micro,Small",Services,New Enterprise,21,SC/ST,Business Setup,49.3,MEDIUM,NOT_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00279,CGTMSE,SYNTHETIC_DEMO,Small,Services,Existing Enterprise,58,SC/ST,Business Setup,0.7,HIGH,ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00280,Stand-Up India,SYNTHETIC_DEMO,Small,Agro Processing,Both,22,Any,Equipment,4.4,MEDIUM,NOT_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00281,PMFME,SYNTHETIC_DEMO,"Micro,Small",Food Processing,New Enterprise,34,Women,Technology,29.1,MEDIUM,NOT_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00282,MUDRA,SYNTHETIC_DEMO,Medium,Services,Both,39,General,Technology,44.5,HIGH,NOT_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00283,PMEGP,SYNTHETIC_DEMO,"Micro,Small",Services,Both,30,Women,Technology,24.4,LOW,POTENTIALLY_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00284,Stand-Up India,SYNTHETIC_DEMO,"Micro,Small",Agro Processing,New Enterprise,38,Women,Working Capital,39.2,LOW,POTENTIALLY_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00285,Technology Upgradation,SYNTHETIC_DEMO,"Micro,Small",Services,Both,38,Women,Technology,49.8,MEDIUM,NOT_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00286,CGTMSE,SYNTHETIC_DEMO,"Micro,Small",Manufacturing,Both,26,Women,Training,26.8,HIGH,ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00287,PMFME,SYNTHETIC_DEMO,Medium,General MSME,New Enterprise,40,Any,Equipment,4.1,MEDIUM,NOT_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00288,PMEGP,SYNTHETIC_DEMO,"Micro,Small",General MSME,New Enterprise,40,General,Technology,11.2,LOW,ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00289,MUDRA,SYNTHETIC_DEMO,Medium,Food Processing,New Enterprise,35,General,Business Setup,46.9,HIGH,ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00290,CGTMSE,SYNTHETIC_DEMO,"Micro,Small",Services,Both,25,Any,Training,35.0,MEDIUM,ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00291,PMEGP,SYNTHETIC_DEMO,"Micro,Small",Services,New Enterprise,52,Any,Technology,47.2,HIGH,ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00292,Digital MSME,SYNTHETIC_DEMO,"Micro,Small",Food Processing,Existing Enterprise,39,General,Technology,1.2,LOW,POTENTIALLY_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00293,Technology Upgradation,SYNTHETIC_DEMO,Small,Food Processing,Both,62,Women,Technology,40.3,HIGH,POTENTIALLY_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00294,MUDRA,SYNTHETIC_DEMO,"Micro,Small",Food Processing,Both,41,Women,Equipment,5.4,LOW,NOT_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00295,CGTMSE,SYNTHETIC_DEMO,Micro,General MSME,Both,64,Any,Technology,39.1,LOW,NOT_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00296,PMFME,SYNTHETIC_DEMO,Micro,Food Processing,Both,44,Any,Working Capital,3.7,LOW,NOT_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00297,Technology Upgradation,SYNTHETIC_DEMO,"Micro,Small",Food Processing,Both,25,Women,Business Setup,16.3,MEDIUM,NOT_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00298,Stand-Up India,SYNTHETIC_DEMO,"Micro,Small",Manufacturing,Existing Enterprise,41,Women,Equipment,38.1,HIGH,NOT_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00299,PMFME,SYNTHETIC_DEMO,Micro,General MSME,Existing Enterprise,32,Women,Business Setup,10.6,LOW,ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00300,Technology Upgradation,SYNTHETIC_DEMO,Small,General MSME,New Enterprise,55,Any,Equipment,15.4,HIGH,POTENTIALLY_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00301,Stand-Up India,SYNTHETIC_DEMO,Micro,General MSME,Existing Enterprise,59,SC/ST,Technology,25.1,LOW,POTENTIALLY_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00302,CGTMSE,SYNTHETIC_DEMO,Medium,Agro Processing,New Enterprise,22,General,Working Capital,22.3,MEDIUM,ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00303,Stand-Up India,SYNTHETIC_DEMO,Medium,Manufacturing,New Enterprise,23,Women,Equipment,23.8,HIGH,POTENTIALLY_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00304,Technology Upgradation,SYNTHETIC_DEMO,Medium,Services,New Enterprise,41,General,Working Capital,47.3,HIGH,POTENTIALLY_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00305,Technology Upgradation,SYNTHETIC_DEMO,Micro,General MSME,Both,58,SC/ST,Equipment,39.6,MEDIUM,NOT_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00306,Technology Upgradation,SYNTHETIC_DEMO,"Micro,Small",Services,Existing Enterprise,44,Women,Working Capital,7.2,MEDIUM,POTENTIALLY_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00307,PMEGP,SYNTHETIC_DEMO,Medium,Food Processing,New Enterprise,29,Any,Business Setup,19.2,LOW,POTENTIALLY_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00308,Stand-Up India,SYNTHETIC_DEMO,Micro,Food Processing,Existing Enterprise,48,Women,Training,45.5,MEDIUM,NOT_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00309,MUDRA,SYNTHETIC_DEMO,Medium,Services,Both,27,General,Working Capital,18.1,HIGH,NOT_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00310,PMFME,SYNTHETIC_DEMO,Small,Food Processing,New Enterprise,61,Women,Working Capital,33.1,MEDIUM,NOT_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00311,Technology Upgradation,SYNTHETIC_DEMO,Medium,General MSME,Both,42,General,Business Setup,0.9,LOW,POTENTIALLY_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00312,Stand-Up India,SYNTHETIC_DEMO,Small,Agro Processing,Existing Enterprise,47,Women,Equipment,30.2,LOW,POTENTIALLY_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00313,Digital MSME,SYNTHETIC_DEMO,Medium,Services,New Enterprise,64,Women,Equipment,16.3,MEDIUM,POTENTIALLY_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00314,PMFME,SYNTHETIC_DEMO,Micro,Manufacturing,Existing Enterprise,51,Women,Working Capital,32.1,HIGH,POTENTIALLY_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00315,PMFME,SYNTHETIC_DEMO,Micro,General MSME,Both,49,Any,Training,48.7,MEDIUM,NOT_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00316,Digital MSME,SYNTHETIC_DEMO,Micro,Food Processing,Both,28,General,Training,19.3,MEDIUM,POTENTIALLY_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00317,Digital MSME,SYNTHETIC_DEMO,Micro,Agro Processing,Both,30,SC/ST,Technology,22.4,HIGH,ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00318,CGTMSE,SYNTHETIC_DEMO,Medium,Food Processing,Existing Enterprise,56,Any,Technology,4.2,HIGH,ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00319,CGTMSE,SYNTHETIC_DEMO,Small,Services,Existing Enterprise,37,SC/ST,Training,45.1,HIGH,ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00320,PMEGP,SYNTHETIC_DEMO,"Micro,Small",Food Processing,New Enterprise,23,Any,Technology,35.3,LOW,NOT_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00321,Digital MSME,SYNTHETIC_DEMO,Medium,Services,Existing Enterprise,19,Women,Technology,44.3,HIGH,NOT_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00322,Digital MSME,SYNTHETIC_DEMO,"Micro,Small",General MSME,Both,59,SC/ST,Training,42.2,LOW,NOT_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00323,PMFME,SYNTHETIC_DEMO,"Micro,Small",Services,Both,44,General,Business Setup,27.5,HIGH,NOT_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00324,PMEGP,SYNTHETIC_DEMO,Small,Services,New Enterprise,33,SC/ST,Business Setup,45.7,LOW,NOT_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00325,PMFME,SYNTHETIC_DEMO,Medium,Services,New Enterprise,54,General,Technology,37.4,MEDIUM,POTENTIALLY_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00326,PMFME,SYNTHETIC_DEMO,"Micro,Small",Manufacturing,Existing Enterprise,38,General,Business Setup,45.9,HIGH,ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00327,Digital MSME,SYNTHETIC_DEMO,Small,General MSME,New Enterprise,50,SC/ST,Business Setup,6.7,MEDIUM,POTENTIALLY_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00328,PMEGP,SYNTHETIC_DEMO,Micro,General MSME,New Enterprise,40,SC/ST,Working Capital,1.8,HIGH,ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00329,MUDRA,SYNTHETIC_DEMO,Small,Agro Processing,New Enterprise,32,General,Business Setup,24.0,HIGH,ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00330,CGTMSE,SYNTHETIC_DEMO,Small,Food Processing,New Enterprise,54,Women,Working Capital,19.4,LOW,NOT_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00331,Digital MSME,SYNTHETIC_DEMO,"Micro,Small",Food Processing,New Enterprise,32,Women,Business Setup,16.4,HIGH,NOT_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00332,PMFME,SYNTHETIC_DEMO,Micro,Manufacturing,Existing Enterprise,47,Women,Equipment,20.5,MEDIUM,ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00333,Stand-Up India,SYNTHETIC_DEMO,Medium,Manufacturing,New Enterprise,42,Women,Working Capital,30.7,MEDIUM,POTENTIALLY_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00334,PMEGP,SYNTHETIC_DEMO,Micro,General MSME,Both,22,General,Training,19.8,HIGH,POTENTIALLY_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00335,Stand-Up India,SYNTHETIC_DEMO,Small,Services,Existing Enterprise,42,General,Working Capital,44.0,MEDIUM,NOT_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00336,PMEGP,SYNTHETIC_DEMO,Small,Manufacturing,New Enterprise,26,General,Equipment,22.9,MEDIUM,ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00337,PMFME,SYNTHETIC_DEMO,Small,Agro Processing,New Enterprise,64,SC/ST,Training,5.9,LOW,POTENTIALLY_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00338,Stand-Up India,SYNTHETIC_DEMO,Medium,General MSME,Both,37,General,Technology,42.9,HIGH,POTENTIALLY_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00339,Digital MSME,SYNTHETIC_DEMO,"Micro,Small",Agro Processing,Existing Enterprise,32,Any,Training,19.3,LOW,POTENTIALLY_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00340,PMEGP,SYNTHETIC_DEMO,Small,General MSME,New Enterprise,22,Women,Working Capital,27.4,MEDIUM,NOT_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00341,PMEGP,SYNTHETIC_DEMO,Medium,General MSME,Both,44,Any,Business Setup,21.8,LOW,NOT_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00342,PMFME,SYNTHETIC_DEMO,Medium,Services,New Enterprise,55,General,Working Capital,3.7,LOW,NOT_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00343,Stand-Up India,SYNTHETIC_DEMO,Medium,Agro Processing,New Enterprise,50,General,Training,18.9,LOW,ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00344,PMEGP,SYNTHETIC_DEMO,Micro,General MSME,Existing Enterprise,18,SC/ST,Working Capital,22.5,MEDIUM,ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00345,PMEGP,SYNTHETIC_DEMO,Medium,Services,Existing Enterprise,25,Women,Technology,24.4,LOW,NOT_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00346,MUDRA,SYNTHETIC_DEMO,Micro,Agro Processing,New Enterprise,25,Women,Working Capital,9.4,MEDIUM,ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00347,Technology Upgradation,SYNTHETIC_DEMO,Micro,Services,Existing Enterprise,58,General,Technology,40.0,MEDIUM,NOT_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00348,Digital MSME,SYNTHETIC_DEMO,Small,Food Processing,Existing Enterprise,19,General,Business Setup,18.0,LOW,NOT_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00349,PMFME,SYNTHETIC_DEMO,Medium,General MSME,New Enterprise,59,SC/ST,Equipment,40.6,HIGH,ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00350,Stand-Up India,SYNTHETIC_DEMO,Small,General MSME,New Enterprise,36,Any,Technology,43.2,LOW,ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00351,PMFME,SYNTHETIC_DEMO,Micro,Food Processing,New Enterprise,38,General,Training,22.3,MEDIUM,ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00352,PMFME,SYNTHETIC_DEMO,Small,Manufacturing,Both,48,General,Equipment,34.6,HIGH,NOT_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00353,Digital MSME,SYNTHETIC_DEMO,Micro,Services,Both,58,Women,Technology,6.6,HIGH,ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00354,PMFME,SYNTHETIC_DEMO,Medium,General MSME,Existing Enterprise,52,SC/ST,Technology,36.0,LOW,ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00355,Digital MSME,SYNTHETIC_DEMO,Medium,Food Processing,Both,18,Any,Business Setup,2.0,HIGH,NOT_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00356,Technology Upgradation,SYNTHETIC_DEMO,Small,General MSME,Existing Enterprise,28,Any,Business Setup,32.2,HIGH,POTENTIALLY_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00357,CGTMSE,SYNTHETIC_DEMO,Micro,Manufacturing,Both,40,General,Training,46.1,LOW,ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00358,PMEGP,SYNTHETIC_DEMO,Medium,Services,New Enterprise,19,Any,Training,49.9,LOW,POTENTIALLY_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00359,PMEGP,SYNTHETIC_DEMO,"Micro,Small",Services,Both,60,Women,Technology,25.0,LOW,ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00360,Technology Upgradation,SYNTHETIC_DEMO,Medium,Manufacturing,Both,54,Any,Training,30.3,HIGH,ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00361,Digital MSME,SYNTHETIC_DEMO,"Micro,Small",Agro Processing,New Enterprise,44,SC/ST,Working Capital,13.2,HIGH,ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00362,Digital MSME,SYNTHETIC_DEMO,Small,General MSME,Existing Enterprise,56,Any,Working Capital,15.7,MEDIUM,POTENTIALLY_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00363,MUDRA,SYNTHETIC_DEMO,"Micro,Small",General MSME,Both,19,General,Working Capital,47.0,MEDIUM,ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00364,Technology Upgradation,SYNTHETIC_DEMO,"Micro,Small",Services,New Enterprise,33,SC/ST,Technology,3.3,HIGH,NOT_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00365,CGTMSE,SYNTHETIC_DEMO,Small,General MSME,New Enterprise,56,Any,Technology,31.4,LOW,ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00366,MUDRA,SYNTHETIC_DEMO,"Micro,Small",Food Processing,Existing Enterprise,26,General,Business Setup,38.6,HIGH,POTENTIALLY_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00367,Technology Upgradation,SYNTHETIC_DEMO,Micro,General MSME,Existing Enterprise,55,General,Equipment,14.0,HIGH,POTENTIALLY_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00368,CGTMSE,SYNTHETIC_DEMO,"Micro,Small",General MSME,Existing Enterprise,20,Women,Training,8.2,LOW,ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00369,MUDRA,SYNTHETIC_DEMO,Small,Food Processing,Existing Enterprise,37,Any,Working Capital,41.6,MEDIUM,POTENTIALLY_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00370,Stand-Up India,SYNTHETIC_DEMO,Micro,General MSME,Both,39,General,Technology,12.3,LOW,NOT_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00371,MUDRA,SYNTHETIC_DEMO,Medium,Food Processing,Existing Enterprise,48,SC/ST,Working Capital,17.3,MEDIUM,NOT_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00372,MUDRA,SYNTHETIC_DEMO,Medium,Agro Processing,Both,56,Women,Business Setup,41.9,MEDIUM,ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00373,PMFME,SYNTHETIC_DEMO,"Micro,Small",Food Processing,Existing Enterprise,49,SC/ST,Training,40.9,HIGH,ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00374,CGTMSE,SYNTHETIC_DEMO,Small,Manufacturing,Existing Enterprise,38,SC/ST,Working Capital,12.6,LOW,POTENTIALLY_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00375,Digital MSME,SYNTHETIC_DEMO,Small,Manufacturing,New Enterprise,22,Any,Training,45.6,LOW,POTENTIALLY_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00376,CGTMSE,SYNTHETIC_DEMO,Medium,Agro Processing,New Enterprise,64,Women,Technology,32.0,LOW,ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00377,Technology Upgradation,SYNTHETIC_DEMO,Medium,General MSME,New Enterprise,40,Women,Technology,44.7,MEDIUM,NOT_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00378,MUDRA,SYNTHETIC_DEMO,"Micro,Small",Agro Processing,New Enterprise,61,Women,Equipment,26.1,MEDIUM,NOT_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00379,Digital MSME,SYNTHETIC_DEMO,"Micro,Small",Manufacturing,Both,24,Any,Working Capital,31.5,HIGH,NOT_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00380,MUDRA,SYNTHETIC_DEMO,Micro,Manufacturing,Existing Enterprise,38,General,Business Setup,10.6,MEDIUM,ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00381,Technology Upgradation,SYNTHETIC_DEMO,Small,Agro Processing,Both,64,General,Business Setup,34.5,MEDIUM,POTENTIALLY_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00382,PMEGP,SYNTHETIC_DEMO,Small,Agro Processing,New Enterprise,35,Any,Business Setup,6.8,MEDIUM,POTENTIALLY_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00383,Digital MSME,SYNTHETIC_DEMO,"Micro,Small",Food Processing,Existing Enterprise,33,Any,Technology,43.0,HIGH,POTENTIALLY_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00384,Stand-Up India,SYNTHETIC_DEMO,Medium,General MSME,New Enterprise,48,Any,Business Setup,47.9,LOW,NOT_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00385,PMFME,SYNTHETIC_DEMO,Small,Agro Processing,Existing Enterprise,54,Women,Working Capital,7.7,LOW,ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00386,CGTMSE,SYNTHETIC_DEMO,Medium,Services,Existing Enterprise,55,General,Training,10.4,LOW,POTENTIALLY_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00387,Digital MSME,SYNTHETIC_DEMO,Medium,Manufacturing,New Enterprise,29,Any,Business Setup,41.7,MEDIUM,ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00388,Digital MSME,SYNTHETIC_DEMO,Small,Services,Both,52,General,Working Capital,37.9,MEDIUM,POTENTIALLY_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00389,Digital MSME,SYNTHETIC_DEMO,Micro,Services,Existing Enterprise,53,SC/ST,Working Capital,24.1,LOW,POTENTIALLY_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00390,PMFME,SYNTHETIC_DEMO,"Micro,Small",General MSME,Both,28,General,Technology,11.3,HIGH,ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00391,PMFME,SYNTHETIC_DEMO,"Micro,Small",Services,Both,19,General,Training,5.0,MEDIUM,ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00392,MUDRA,SYNTHETIC_DEMO,Medium,Manufacturing,New Enterprise,50,General,Working Capital,23.8,HIGH,ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00393,PMFME,SYNTHETIC_DEMO,Medium,Manufacturing,Both,19,SC/ST,Business Setup,44.6,MEDIUM,POTENTIALLY_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00394,Digital MSME,SYNTHETIC_DEMO,Micro,General MSME,Existing Enterprise,32,SC/ST,Technology,9.0,MEDIUM,POTENTIALLY_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00395,Digital MSME,SYNTHETIC_DEMO,Medium,Food Processing,Existing Enterprise,34,SC/ST,Equipment,49.6,HIGH,NOT_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00396,Digital MSME,SYNTHETIC_DEMO,Medium,Food Processing,Existing Enterprise,22,SC/ST,Working Capital,20.1,LOW,ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00397,Stand-Up India,SYNTHETIC_DEMO,Micro,Services,Existing Enterprise,30,SC/ST,Equipment,4.2,MEDIUM,POTENTIALLY_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00398,PMFME,SYNTHETIC_DEMO,"Micro,Small",Food Processing,New Enterprise,59,SC/ST,Training,21.4,LOW,NOT_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00399,CGTMSE,SYNTHETIC_DEMO,Small,General MSME,Both,61,General,Training,21.4,LOW,POTENTIALLY_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00400,PMEGP,SYNTHETIC_DEMO,"Micro,Small",Food Processing,Existing Enterprise,41,Any,Equipment,13.9,MEDIUM,NOT_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00401,Stand-Up India,SYNTHETIC_DEMO,Small,General MSME,Both,37,SC/ST,Working Capital,25.7,MEDIUM,NOT_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00402,Stand-Up India,SYNTHETIC_DEMO,Small,Services,Both,37,Any,Equipment,8.1,LOW,ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00403,Technology Upgradation,SYNTHETIC_DEMO,"Micro,Small",Food Processing,Existing Enterprise,27,Women,Equipment,10.6,MEDIUM,ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00404,Stand-Up India,SYNTHETIC_DEMO,"Micro,Small",Food Processing,Both,47,SC/ST,Technology,12.6,MEDIUM,POTENTIALLY_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00405,CGTMSE,SYNTHETIC_DEMO,Medium,Services,Both,27,General,Business Setup,27.8,MEDIUM,POTENTIALLY_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00406,MUDRA,SYNTHETIC_DEMO,"Micro,Small",Food Processing,Both,46,SC/ST,Training,36.8,MEDIUM,NOT_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00407,PMFME,SYNTHETIC_DEMO,Small,General MSME,Existing Enterprise,42,General,Business Setup,5.7,LOW,POTENTIALLY_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00408,CGTMSE,SYNTHETIC_DEMO,Small,Manufacturing,New Enterprise,37,SC/ST,Technology,28.1,LOW,ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00409,Digital MSME,SYNTHETIC_DEMO,Small,Agro Processing,Both,39,SC/ST,Technology,8.3,LOW,NOT_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00410,PMEGP,SYNTHETIC_DEMO,Small,General MSME,Existing Enterprise,18,Women,Equipment,34.1,LOW,NOT_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00411,Technology Upgradation,SYNTHETIC_DEMO,"Micro,Small",Manufacturing,Both,30,SC/ST,Technology,2.8,HIGH,ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00412,Digital MSME,SYNTHETIC_DEMO,Micro,General MSME,New Enterprise,40,SC/ST,Training,5.3,LOW,POTENTIALLY_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00413,CGTMSE,SYNTHETIC_DEMO,Medium,Food Processing,Existing Enterprise,53,General,Equipment,13.3,LOW,POTENTIALLY_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00414,Technology Upgradation,SYNTHETIC_DEMO,"Micro,Small",Services,New Enterprise,34,General,Training,49.0,HIGH,NOT_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00415,MUDRA,SYNTHETIC_DEMO,Micro,Services,New Enterprise,52,SC/ST,Technology,47.7,LOW,ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00416,Digital MSME,SYNTHETIC_DEMO,Small,General MSME,Both,42,SC/ST,Equipment,12.4,LOW,ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00417,MUDRA,SYNTHETIC_DEMO,Medium,Food Processing,New Enterprise,36,Any,Working Capital,13.1,LOW,ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00418,PMFME,SYNTHETIC_DEMO,Small,Food Processing,Existing Enterprise,43,Any,Technology,47.7,HIGH,NOT_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00419,CGTMSE,SYNTHETIC_DEMO,Small,Services,New Enterprise,40,SC/ST,Training,11.2,MEDIUM,POTENTIALLY_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00420,Technology Upgradation,SYNTHETIC_DEMO,Micro,Food Processing,Both,28,Any,Business Setup,23.6,HIGH,NOT_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00421,CGTMSE,SYNTHETIC_DEMO,Small,Manufacturing,New Enterprise,19,Women,Technology,46.6,HIGH,NOT_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00422,PMFME,SYNTHETIC_DEMO,"Micro,Small",Agro Processing,New Enterprise,36,Women,Business Setup,35.2,MEDIUM,NOT_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00423,Digital MSME,SYNTHETIC_DEMO,Medium,Food Processing,New Enterprise,35,Women,Equipment,30.0,LOW,ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00424,Stand-Up India,SYNTHETIC_DEMO,Medium,Food Processing,New Enterprise,58,Women,Training,15.8,HIGH,ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00425,PMFME,SYNTHETIC_DEMO,"Micro,Small",Manufacturing,New Enterprise,60,Women,Working Capital,47.8,HIGH,POTENTIALLY_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00426,Stand-Up India,SYNTHETIC_DEMO,Medium,Agro Processing,Existing Enterprise,55,General,Working Capital,36.8,LOW,POTENTIALLY_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00427,Technology Upgradation,SYNTHETIC_DEMO,"Micro,Small",Manufacturing,Both,61,Any,Equipment,39.2,MEDIUM,NOT_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00428,MUDRA,SYNTHETIC_DEMO,Small,Manufacturing,New Enterprise,29,Women,Training,47.5,MEDIUM,ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00429,Digital MSME,SYNTHETIC_DEMO,Small,Agro Processing,New Enterprise,43,SC/ST,Technology,9.8,LOW,POTENTIALLY_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00430,CGTMSE,SYNTHETIC_DEMO,"Micro,Small",Manufacturing,New Enterprise,33,Any,Technology,48.1,MEDIUM,NOT_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00431,PMEGP,SYNTHETIC_DEMO,Medium,Agro Processing,New Enterprise,57,General,Training,15.1,LOW,NOT_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00432,PMEGP,SYNTHETIC_DEMO,"Micro,Small",Agro Processing,Existing Enterprise,46,General,Training,28.8,HIGH,NOT_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00433,CGTMSE,SYNTHETIC_DEMO,Small,Agro Processing,Both,60,General,Technology,27.6,HIGH,NOT_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00434,Technology Upgradation,SYNTHETIC_DEMO,Medium,Manufacturing,Both,51,Any,Business Setup,26.0,LOW,ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00435,Stand-Up India,SYNTHETIC_DEMO,Small,Food Processing,Existing Enterprise,22,Women,Technology,27.3,HIGH,ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00436,MUDRA,SYNTHETIC_DEMO,Medium,Agro Processing,Existing Enterprise,21,Women,Training,37.8,HIGH,ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00437,Digital MSME,SYNTHETIC_DEMO,"Micro,Small",Food Processing,New Enterprise,38,SC/ST,Business Setup,30.5,LOW,ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00438,Stand-Up India,SYNTHETIC_DEMO,Micro,Food Processing,Existing Enterprise,20,Women,Technology,13.2,MEDIUM,POTENTIALLY_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00439,Technology Upgradation,SYNTHETIC_DEMO,Medium,Manufacturing,Both,43,General,Equipment,28.3,LOW,POTENTIALLY_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00440,CGTMSE,SYNTHETIC_DEMO,Small,Services,Existing Enterprise,64,Women,Working Capital,23.0,LOW,ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00441,PMFME,SYNTHETIC_DEMO,Micro,Food Processing,Existing Enterprise,50,Women,Working Capital,44.6,LOW,POTENTIALLY_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00442,MUDRA,SYNTHETIC_DEMO,"Micro,Small",Manufacturing,Both,18,Women,Technology,31.1,LOW,ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00443,PMEGP,SYNTHETIC_DEMO,Small,General MSME,Both,37,Any,Business Setup,22.2,MEDIUM,POTENTIALLY_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00444,PMFME,SYNTHETIC_DEMO,Micro,Agro Processing,New Enterprise,26,Any,Training,32.5,HIGH,ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00445,Digital MSME,SYNTHETIC_DEMO,Medium,Services,Both,20,General,Working Capital,8.5,HIGH,ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00446,CGTMSE,SYNTHETIC_DEMO,Small,Services,Both,24,General,Working Capital,13.8,HIGH,NOT_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00447,Stand-Up India,SYNTHETIC_DEMO,Micro,Agro Processing,New Enterprise,18,General,Equipment,31.8,HIGH,ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00448,MUDRA,SYNTHETIC_DEMO,Micro,Food Processing,Both,64,Any,Technology,40.3,HIGH,POTENTIALLY_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00449,Technology Upgradation,SYNTHETIC_DEMO,Medium,Services,Existing Enterprise,28,Women,Equipment,19.8,HIGH,ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00450,Stand-Up India,SYNTHETIC_DEMO,Medium,Manufacturing,Both,50,Any,Working Capital,28.6,LOW,NOT_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00451,PMEGP,SYNTHETIC_DEMO,Micro,Food Processing,New Enterprise,31,SC/ST,Equipment,40.1,LOW,POTENTIALLY_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00452,MUDRA,SYNTHETIC_DEMO,Medium,Food Processing,Both,54,SC/ST,Equipment,43.9,LOW,NOT_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00453,Stand-Up India,SYNTHETIC_DEMO,"Micro,Small",General MSME,New Enterprise,49,SC/ST,Working Capital,2.8,HIGH,POTENTIALLY_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00454,CGTMSE,SYNTHETIC_DEMO,Micro,Agro Processing,Existing Enterprise,60,SC/ST,Technology,22.0,MEDIUM,NOT_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00455,PMFME,SYNTHETIC_DEMO,"Micro,Small",General MSME,Existing Enterprise,37,Any,Business Setup,34.1,MEDIUM,NOT_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00456,Technology Upgradation,SYNTHETIC_DEMO,Medium,Manufacturing,Both,20,Women,Training,24.8,MEDIUM,NOT_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00457,Technology Upgradation,SYNTHETIC_DEMO,Micro,Agro Processing,Existing Enterprise,61,General,Training,42.6,LOW,ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00458,MUDRA,SYNTHETIC_DEMO,"Micro,Small",Food Processing,Existing Enterprise,55,General,Business Setup,30.5,LOW,NOT_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00459,MUDRA,SYNTHETIC_DEMO,"Micro,Small",Services,Both,39,SC/ST,Training,39.3,LOW,ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00460,PMFME,SYNTHETIC_DEMO,Small,Services,New Enterprise,24,General,Training,38.6,HIGH,POTENTIALLY_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00461,PMEGP,SYNTHETIC_DEMO,Micro,Services,Existing Enterprise,21,Women,Technology,26.1,HIGH,POTENTIALLY_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00462,PMFME,SYNTHETIC_DEMO,Small,Manufacturing,New Enterprise,36,Any,Equipment,4.8,LOW,ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00463,Digital MSME,SYNTHETIC_DEMO,Small,Agro Processing,Existing Enterprise,54,General,Equipment,41.6,HIGH,NOT_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00464,CGTMSE,SYNTHETIC_DEMO,Small,Manufacturing,New Enterprise,48,General,Training,37.5,HIGH,POTENTIALLY_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00465,Technology Upgradation,SYNTHETIC_DEMO,Micro,Services,Existing Enterprise,29,General,Training,48.6,LOW,POTENTIALLY_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00466,PMEGP,SYNTHETIC_DEMO,Medium,General MSME,New Enterprise,29,Any,Business Setup,35.3,LOW,ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00467,MUDRA,SYNTHETIC_DEMO,Micro,Manufacturing,New Enterprise,24,Any,Training,15.8,MEDIUM,POTENTIALLY_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00468,PMFME,SYNTHETIC_DEMO,"Micro,Small",Food Processing,Both,64,Women,Business Setup,35.2,MEDIUM,POTENTIALLY_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00469,Technology Upgradation,SYNTHETIC_DEMO,Small,Agro Processing,Both,45,General,Training,11.3,LOW,POTENTIALLY_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00470,PMEGP,SYNTHETIC_DEMO,Medium,Services,New Enterprise,19,SC/ST,Business Setup,9.5,LOW,NOT_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00471,Technology Upgradation,SYNTHETIC_DEMO,Small,General MSME,Both,59,Women,Working Capital,31.0,HIGH,POTENTIALLY_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00472,MUDRA,SYNTHETIC_DEMO,"Micro,Small",Food Processing,Existing Enterprise,48,SC/ST,Working Capital,13.7,LOW,NOT_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00473,Technology Upgradation,SYNTHETIC_DEMO,"Micro,Small",Services,Existing Enterprise,57,General,Equipment,48.2,HIGH,NOT_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00474,CGTMSE,SYNTHETIC_DEMO,Micro,Food Processing,New Enterprise,38,Women,Technology,9.7,LOW,NOT_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00475,MUDRA,SYNTHETIC_DEMO,Micro,Food Processing,Existing Enterprise,52,SC/ST,Business Setup,41.2,LOW,NOT_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00476,CGTMSE,SYNTHETIC_DEMO,"Micro,Small",Manufacturing,New Enterprise,52,General,Working Capital,48.4,MEDIUM,POTENTIALLY_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00477,Digital MSME,SYNTHETIC_DEMO,"Micro,Small",Services,Existing Enterprise,50,SC/ST,Business Setup,6.4,LOW,POTENTIALLY_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00478,PMEGP,SYNTHETIC_DEMO,Small,Services,New Enterprise,23,SC/ST,Equipment,7.4,HIGH,NOT_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00479,Stand-Up India,SYNTHETIC_DEMO,Micro,Food Processing,Existing Enterprise,44,SC/ST,Training,21.6,LOW,ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00480,PMEGP,SYNTHETIC_DEMO,Small,General MSME,Both,50,Women,Business Setup,49.7,HIGH,ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00481,MUDRA,SYNTHETIC_DEMO,Micro,Manufacturing,Both,53,Any,Training,48.0,MEDIUM,POTENTIALLY_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00482,MUDRA,SYNTHETIC_DEMO,Small,Services,New Enterprise,54,General,Business Setup,43.8,LOW,ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00483,PMFME,SYNTHETIC_DEMO,"Micro,Small",Services,Existing Enterprise,34,SC/ST,Training,41.6,MEDIUM,POTENTIALLY_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00484,PMFME,SYNTHETIC_DEMO,Small,Agro Processing,Both,35,Any,Equipment,39.2,HIGH,NOT_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00485,Technology Upgradation,SYNTHETIC_DEMO,Medium,Agro Processing,Existing Enterprise,21,General,Technology,24.9,LOW,NOT_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00486,PMFME,SYNTHETIC_DEMO,"Micro,Small",Services,Existing Enterprise,44,SC/ST,Technology,19.6,LOW,ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00487,PMEGP,SYNTHETIC_DEMO,"Micro,Small",Food Processing,New Enterprise,60,Any,Training,21.7,HIGH,NOT_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00488,MUDRA,SYNTHETIC_DEMO,Small,Manufacturing,Both,25,Women,Working Capital,5.9,LOW,ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00489,CGTMSE,SYNTHETIC_DEMO,Micro,General MSME,Existing Enterprise,32,Women,Working Capital,4.3,LOW,NOT_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00490,MUDRA,SYNTHETIC_DEMO,"Micro,Small",General MSME,New Enterprise,49,Women,Equipment,39.6,HIGH,NOT_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00491,CGTMSE,SYNTHETIC_DEMO,Medium,Manufacturing,New Enterprise,40,General,Technology,48.1,MEDIUM,ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00492,Technology Upgradation,SYNTHETIC_DEMO,Small,Services,New Enterprise,62,General,Technology,21.0,MEDIUM,POTENTIALLY_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00493,Digital MSME,SYNTHETIC_DEMO,"Micro,Small",Manufacturing,New Enterprise,59,SC/ST,Equipment,23.8,LOW,ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00494,Digital MSME,SYNTHETIC_DEMO,"Micro,Small",Food Processing,Both,59,SC/ST,Working Capital,23.4,LOW,NOT_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00495,PMFME,SYNTHETIC_DEMO,Micro,Services,Both,30,Any,Training,37.3,LOW,NOT_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00496,Digital MSME,SYNTHETIC_DEMO,Micro,Food Processing,New Enterprise,31,General,Training,30.2,LOW,POTENTIALLY_ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00497,Technology Upgradation,SYNTHETIC_DEMO,Micro,Services,Existing Enterprise,24,SC/ST,Working Capital,2.6,LOW,ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00498,PMFME,SYNTHETIC_DEMO,Micro,Food Processing,Existing Enterprise,63,Women,Business Setup,23.5,MEDIUM,ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00499,Stand-Up India,SYNTHETIC_DEMO,Medium,General MSME,Both,38,SC/ST,Equipment,26.8,MEDIUM,ELIGIBLE,Synthetic demo record — verify against current official notification before use.
+SCH-00500,Digital MSME,SYNTHETIC_DEMO,Micro,Services,Both,35,Women,Equipment,20.1,HIGH,POTENTIALLY_ELIGIBLE,Synthetic demo record — verify against current official notification before use.

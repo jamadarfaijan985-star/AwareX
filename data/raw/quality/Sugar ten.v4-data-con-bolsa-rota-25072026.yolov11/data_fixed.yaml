@@ -1,0 +1,6 @@
+train: ./train/images
+val: ./valid_fixed/images
+test: ./test/images
+
+nc: 3
+names: ['Azucar BLANKA 50k', 'Azucar Blanca Defectuosa', 'Azucar Rubia 50K']

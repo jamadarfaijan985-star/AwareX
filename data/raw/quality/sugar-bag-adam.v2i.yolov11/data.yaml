@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 1
+names: ['sugar-bag']
+
+roboflow:
+  workspace: issmwithbilalaftab
+  project: sugar-bag-adam
+  version: 2
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/issmwithbilalaftab/sugar-bag-adam/dataset/2

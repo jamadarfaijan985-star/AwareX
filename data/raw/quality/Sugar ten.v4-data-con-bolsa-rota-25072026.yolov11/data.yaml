@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 3
+names: ['Azucar BLANKA 50k', 'Azucar Blanca Defectuosa', 'Azucar Rubia 50K']
+
+roboflow:
+  workspace: vision-isidro-xpamg
+  project: sugar-ten
+  version: 4
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/vision-isidro-xpamg/sugar-ten/dataset/4
